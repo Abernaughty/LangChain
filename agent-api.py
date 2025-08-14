@@ -55,3 +55,16 @@ async def health_check():
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8000)
+
+## Usage:
+# Start server
+# python agent_api.py
+
+## Test with curl
+# $body = @{
+#     message = "What is the weather in Denver?"
+#     thread_id = "user123"
+# } | ConvertTo-Json
+
+# Invoke-RestMethod -Uri "http://localhost:8000/chat" -Method POST -Body $body -ContentType "application/json"
+
