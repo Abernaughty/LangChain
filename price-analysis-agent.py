@@ -578,7 +578,13 @@ def main():
     print("5. Interactive AI mode")
     
     while True:
-        print("\n" + "-"*50)
+        print("\n" + "-"*50 + "\n")
+        print("\n🎯 Analysis Options:")
+        print("1. Analyze specific card")
+        print("2. Show top performers") 
+        print("3. Portfolio overview")
+        print("4. Compare specific cards")
+        print("5. Interactive AI mode")
         choice = input("Enter choice (1-5) or 'quit': ").strip()
         
         if choice.lower() == 'quit':
