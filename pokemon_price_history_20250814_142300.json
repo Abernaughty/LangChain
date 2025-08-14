@@ -1,0 +1,414 @@
+{
+  "23085": {
+    "data": {
+      "2025-08-13": {
+        "cm_low": 285,
+        "tcg_player_market": null
+      },
+      "2025-08-12": {
+        "cm_low": 300,
+        "tcg_player_market": null
+      },
+      "2025-08-11": {
+        "cm_low": 319,
+        "tcg_player_market": null
+      },
+      "2025-08-10": {
+        "cm_low": 319.95,
+        "tcg_player_market": null
+      },
+      "2025-08-09": {
+        "cm_low": 324.95,
+        "tcg_player_market": null
+      },
+      "2025-08-08": {
+        "cm_low": 320,
+        "tcg_player_market": null
+      },
+      "2025-08-07": {
+        "cm_low": 320,
+        "tcg_player_market": null
+      },
+      "2025-08-06": {
+        "cm_low": 345,
+        "tcg_player_market": null
+      },
+      "2025-08-05": {
+        "cm_low": 340,
+        "tcg_player_market": null
+      },
+      "2025-08-04": {
+        "cm_low": 336.66,
+        "tcg_player_market": null
+      },
+      "2025-08-03": {
+        "cm_low": 336.26,
+        "tcg_player_market": null
+      },
+      "2025-08-02": {
+        "cm_low": 330,
+        "tcg_player_market": null
+      },
+      "2025-08-01": {
+        "cm_low": 351.34,
+        "tcg_player_market": null
+      },
+      "2025-07-31": {
+        "cm_low": 334.25,
+        "tcg_player_market": null
+      },
+      "2025-07-30": {
+        "cm_low": 351.05,
+        "tcg_player_market": null
+      },
+      "2025-07-29": {
+        "cm_low": 350,
+        "tcg_player_market": null
+      },
+      "2025-07-28": {
+        "cm_low": 325,
+        "tcg_player_market": null
+      },
+      "2025-07-26": {
+        "cm_low": 325,
+        "tcg_player_market": null
+      },
+      "2025-07-25": {
+        "cm_low": 349.12,
+        "tcg_player_market": null
+      },
+      "2025-07-24": {
+        "cm_low": 320,
+        "tcg_player_market": null
+      },
+      "2025-07-23": {
+        "cm_low": 326.27,
+        "tcg_player_market": null
+      },
+      "2025-07-22": {
+        "cm_low": 326.73,
+        "tcg_player_market": null
+      },
+      "2025-07-21": {
+        "cm_low": 344.55,
+        "tcg_player_market": null
+      },
+      "2025-07-20": {
+        "cm_low": 344.57,
+        "tcg_player_market": null
+      },
+      "2025-07-19": {
+        "cm_low": 338.63,
+        "tcg_player_market": null
+      },
+      "2025-07-18": {
+        "cm_low": 390,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 26
+  },
+  "23086": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.05,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23087": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.6,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23088": {
+    "data": {
+      "2025-07-28": {
+        "cm_low": 0.1,
+        "tcg_player_market": null
+      },
+      "2025-07-26": {
+        "cm_low": 0.3,
+        "tcg_player_market": null
+      },
+      "2025-07-23": {
+        "cm_low": 0.15,
+        "tcg_player_market": null
+      },
+      "2025-07-22": {
+        "cm_low": 0.3,
+        "tcg_player_market": null
+      },
+      "2025-07-21": {
+        "cm_low": 0.38,
+        "tcg_player_market": null
+      },
+      "2025-07-19": {
+        "cm_low": 0.38,
+        "tcg_player_market": null
+      },
+      "2025-07-18": {
+        "cm_low": 0.44,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 7
+  },
+  "23089": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.1,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23090": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.05,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23091": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.1,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23092": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.06,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23093": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.06,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23094": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.06,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23095": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.06,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23096": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.12,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23097": {
+    "data": {
+      "2025-08-04": {
+        "cm_low": 0.02,
+        "tcg_player_market": null
+      },
+      "2025-07-18": {
+        "cm_low": 0.1,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 2
+  },
+  "23098": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.06,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23099": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.05,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23100": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.12,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23101": {
+    "data": {
+      "2025-08-08": {
+        "cm_low": 0.02,
+        "tcg_player_market": null
+      },
+      "2025-07-18": {
+        "cm_low": 0.05,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 2
+  },
+  "23102": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.05,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23103": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.75,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  },
+  "23104": {
+    "data": {
+      "2025-07-18": {
+        "cm_low": 0.12,
+        "tcg_player_market": null
+      }
+    },
+    "paging": {
+      "current": 1,
+      "total": 1,
+      "per_page": 30
+    },
+    "results": 1
+  }
+}
